@@ -10,4 +10,6 @@ Or you can pip install the packages in environment.yml, make sure you are using 
 
 ## How to use?
 
-The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas library ([here])(https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html)
+The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html)
+Use the test_data to get the Gui running and as a template.
+
