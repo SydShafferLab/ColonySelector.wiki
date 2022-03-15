@@ -23,6 +23,8 @@ Now lets color each cluster/colony. In this step the points will be given a colo
 
 By clicking 'Estimate colonies' you can estimate how many colonies there are, or you can type in your guess on the right of the button. You can now click 'Plot predicted colonies' to, you know, plot the predicted colonies. This should color the colonies based on the number in the 'estimated colonies' text window. I recommend inserting an overestimation and fixing it by hand. 
 
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/cluster.png)
+
 ## The Lasso: circle and label colonies.
 
 At any point while using the gui you can use The Lasso. The lasso allows the user to circle any points and say whether those points are a colony (give the points a unique colonyID) or should be ignored/discarded (label the cells as grey and with a -1 as their colonyID, this can then be used later to discard the points). 
