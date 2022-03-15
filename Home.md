@@ -8,3 +8,6 @@ All packages needed to run the Gui are in environment.yml. You can set up an env
 
 Or you can pip install the packages in environment.yml, make sure you are using Python 3.8+ (the environment created will satisfy this). 
 
+## How to use?
+
+The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas library[here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html)
