@@ -26,6 +26,6 @@ To run the Gui:
 
             python path/to/ColonySelector_Gui.py
 
-You should now see the Gui! For information on how to use the Gui go to Page 1.
+You should now see the Gui! For information on how to use the Gui go to Page_1.
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png)
