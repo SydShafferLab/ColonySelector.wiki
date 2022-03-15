@@ -41,6 +41,7 @@ To use the Lasso you will need these hot keys:
 
 1. You can skip Step1 and Step2 and go straight to circling colonies, or use the Gui in any order you want.
 2. The data can be zoomed in and out with the scroll wheel.
-3. The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
-4. The number of estimated colonies controls the gradient of colors that will be used.
+3. The data can be dragged to move around.
+4. The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
+5. The number of estimated colonies controls the gradient of colors that will be used.
 
