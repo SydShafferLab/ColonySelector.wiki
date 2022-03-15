@@ -28,5 +28,4 @@ To run the Gui:
 
 You should now see the Gui! For information on how to use the Gui go to Page 1.
 
-[here](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png).
-
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png)
