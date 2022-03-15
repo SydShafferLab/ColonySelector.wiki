@@ -4,4 +4,4 @@ A Gui for semi-automated colony counting and also fix the clustering by hand. It
 #Requirements
 All packages needed to run the Gui are in enviroment.yml. You can either pip install these packages or set up an enviroment with the following comand line:
 
-conda env create -f path/to/enviroment.yml 
+           conda env create -f path/to/enviroment.yml 
