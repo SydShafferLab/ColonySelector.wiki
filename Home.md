@@ -6,6 +6,13 @@ All packages needed to run the Gui are in environment.yml. You can set up an env
 
            conda env create -f path/to/environment.yml 
 
+Now activate the environment:
+
+           conda activate ColonyEnv
+
+For some reason PyQt5 needs to be pip installed: [link](https://stackoverflow.com/questions/18042919/how-to-install-pyqt5-on-a-new-virtualenv-and-work-on-an-idle)
+           pip install PyQt5
+
 Or you can pip install the packages in environment.yml, make sure you are using Python 3.8+ (the environment created will satisfy this). 
 
 ## How to use?
