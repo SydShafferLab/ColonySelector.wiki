@@ -11,11 +11,22 @@ Now activate the environment:
            conda activate ColonyEnv
 
 For some reason PyQt5 needs to be pip installed: [link](https://stackoverflow.com/questions/18042919/how-to-install-pyqt5-on-a-new-virtualenv-and-work-on-an-idle)
+
            pip install PyQt5
 
-Or you can pip install the packages in environment.yml, make sure you are using Python 3.8+ (the environment created will satisfy this). 
+Make sure you are using Python 3.8+ (the environment create will satisfy this): 
 
-## How to use?
+           python --version
+
+## How to Run?
 
 The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template.
+
+To run the Gui:
+
+            python path/to/ColonySelector_Gui.py
+
+You should now see the Gui! For information on how to use the Gui go to Page 1.
+
+[here](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png).
 
