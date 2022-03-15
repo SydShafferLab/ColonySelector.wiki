@@ -21,7 +21,8 @@ If satisfied with the selected points click 'Clean' to remove all other points.
 
 Now lets color each cluster/colony. In this step the points will be given a color and a unique colonyID that will represent its clustering, this can be used later on to plot and extract the colony information.
 
-By clicking 'Estimate colonies' you can estimate how many colonies there are, or you can type in your guess on the right of the button. You can now click 'Plot predicted colonies' to, you know, plot the predicted colonies. This should color the colonies based on the number in the 'estimated colonies' text window. I recommend inserting an overestimation and fixing it by hand. 
+ * 'Estimate colonies' Estimates how many colonies there are, or you can type in your guess on the right of the button. 
+ * 'Plot predicted colonies' to, you know, plot the predicted colonies. This should color the colonies based on the number in the 'estimated colonies' text window. I recommend inserting an overestimation and fixing it by hand. 
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/cluster.png)
 
