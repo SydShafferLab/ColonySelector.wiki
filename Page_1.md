@@ -17,15 +17,29 @@ If satisfied with the selected points click 'Clean' to remove all other points.
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Clean2.png)
 
-## Step2: Clean the data
+## Step2: Cluster the colonies
+
+Now lets color each cluster/colony. In this step the points will be given a color and a unique colonyID that will represent its clustering, this can be used later on to plot and extract the colony information.
+
+By clicking 'Estimate colonies' you can estimate how many colonies there are, or you can type in your guess on the right of the button. You can now click 'Plot predicted colonies' to, you know, plot the predicted colonies. This should color the colonies based on the number in the 'estimated colonies' text window. I recommend inserting an overestimation and fixing it by hand. 
+
+## The Lasso: circle and label colonies.
+
+At any point while using the gui you can use The Lasso. The lasso allows the user to circle any points and say whether those points are a colony (give the points a unique colonyID) or should be ignored/discarded (label the cells as grey and with a -1 as their colonyID, this can then be used later to discard the points). 
+
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Lasso.png)
+
+To use the Lasso you will need these hot keys:
+
+ * 'Shift' on your keyboard and drag the mouse over the region you want to circle.
+ * 'A' = Accept (all points inside the circle are called a colony)
+ * 'D' = Delete (label the cells as grey and with a -1 as their colonyID)
+
 
 ## Extra tips:
 
-You can skip Step1 and Step2 and go straight to circling colonies.
-
-The data can be zoomed in and out with the scroll wheel.
-
-The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
-
-The number of estimated colonies controls the gradient of colors that will be used
+1. You can skip Step1 and Step2 and go straight to circling colonies, or use the Gui in any order you want.
+2. The data can be zoomed in and out with the scroll wheel.
+3. The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
+4. The number of estimated colonies controls the gradient of colors that will be used.
 
