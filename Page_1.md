@@ -35,6 +35,7 @@ To use the Lasso you will need these hot keys:
  * 'A' = Accept (all points inside the circle are called a colony)
  * 'D' = Delete (label the cells as grey and with a -1 as their colonyID)
 
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Final.png)
 
 ## Extra tips:
 
