@@ -2,8 +2,8 @@
 A Gui for semi-automated colony counting and also fix the clustering by hand. It relies on PyQtGraph, a pure-Python graphics library, for fast manipulations of the data.
 
 ## Requirements
-For Windows make sure you use the Anaconda Prompt.
 All packages needed to run the Gui are in environment.yml. You can set up an environment for the Gui with the following command line:
+For Windows make sure you use the Anaconda Prompt.
 
            conda env create -f path/to/environment.yml 
 
