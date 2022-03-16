@@ -21,7 +21,7 @@ Make sure you are using Python 3.8+ (the environment create will satisfy this):
 
 ## How to Run?
 
-The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template.
+The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template. Open the Gui.py and go to the "User defined Paths:" and change the paths to the test_data. If you are on a Windows use "C:/path/to/test_data" format, this will avoid errors. 
 
 To run the Gui:
 
