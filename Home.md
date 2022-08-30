@@ -33,10 +33,7 @@ Images can be converted from .tif to .jpg to reduce the size and improve speed. 
 
 ## How to Run?
 
-The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template. Open the Gui.py and go to the "User defined Paths:" and change the paths to the test_data. If you are on a Windows use "C:/path/to/test_data" format, this will avoid errors. 
-
-![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
-
+The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template. Open the ColonySelector_Gui.py and go to the "User defined Paths:" and change the paths to the test_data. If you are on a Windows use "C:/path/to/test_data" format, this will avoid errors. 
 
 To run the Gui:
 
@@ -47,3 +44,9 @@ python path/to/ColonySelector_Gui.py
 You should now see the Gui! For information on how to use the Gui go to [How to use?](https://github.com/SydShafferLab/ColonySelector/wiki/Page_1).
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png)
+
+
+
+![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
+
+
