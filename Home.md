@@ -28,7 +28,7 @@ python --version
 ```
 
 ## Optional
-Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run [convert_jpg.py](https://github.com/SydShafferLab/ColonySelector/blob/master/convert_jpg.py) by changing the path to path/to/tif/folder/*.tif. Viewing the image while selecting colonies is preferred but optional, as is explained in "How to Run?".
+Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run [convert_jpg.py](https://github.com/SydShafferLab/ColonySelector/blob/master/convert_jpg.py) by changing the path to path/to/tif/folder/*.tif. Viewing the image while selecting colonies is preferred but optional, as is explained in [How to use?](https://github.com/SydShafferLab/ColonySelector/wiki/Page_1).
 
 
 ## How to Run?
