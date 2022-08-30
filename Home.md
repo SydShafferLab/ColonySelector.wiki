@@ -39,9 +39,9 @@ The data needs to be saved as a two column (x,y) dataframe with .pkl format. Som
 
 https://user-images.githubusercontent.com/72091062/187483954-9b96bf18-1ae9-4844-8a69-d637ff9c9971.mov
 
+[spin_im.mov](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/spin_im.mov)
 
-
-
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/spin_im.mov)
 
 To run the Gui:
 
