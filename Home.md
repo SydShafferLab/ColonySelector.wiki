@@ -5,19 +5,35 @@ A Gui for semi-automated colony counting and also fix the clustering by hand. It
 All packages needed to run the Gui are in environment.yml. You can set up an environment for the Gui with the following command line:
 For Windows make sure you use the Anaconda Prompt.
 
-           conda env create -f path/to/environment.yml 
+```bash
+conda env create -f path/to/environment.yml 
+```
 
 Now activate the environment:
 
-           conda activate ColonyEnv
+```bash
+conda activate ColonyEnv
+```
 
 For some reason PyQt5 needs to be pip installed: [link](https://stackoverflow.com/questions/18042919/how-to-install-pyqt5-on-a-new-virtualenv-and-work-on-an-idle)
 
-           pip install PyQt5
+```bash
+pip install PyQt5
+```
 
 Make sure you are using Python 3.8+ (the environment create will satisfy this): 
 
-           python --version
+```bash
+python --version
+```
+
+## Optional
+Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run _____ by changing the path Viewing the image 
+
+```bash
+conda env create -f path/to/environment.yml 
+```
+
 
 ## How to Run?
 
