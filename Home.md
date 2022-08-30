@@ -1,5 +1,7 @@
 # ColonySelector 
-A Gui for semi-automated colony counting and also fix the clustering by hand. It relies on PyQtGraph, a pure-Python graphics library, for fast manipulations of the data.
+A Gui for semi-automated colony counting and also fixing the clustering by hand. It relies on PyQtGraph, a pure-Python graphics library, for fast manipulations of the data.
+
+I recommend using [CellQuant](https://github.com/gharmange/CellQuant) to get the XY positions of each cell in an image that will be necessary to run the GUI. For now, use the example data to get started. 
 
 ## Requirements
 All packages needed to run the Gui are in environment.yml. You can set up an environment for the Gui with the following command line:
