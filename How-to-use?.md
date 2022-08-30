@@ -43,6 +43,12 @@ To use the Lasso you will need these hot keys:
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Final.png)
 
+## Align the image
+
+The image can be moved, spun, and flipped to align it to the data. Bellow is an example of this:
+
+![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
+
 ## Extra tips:
 
 1. You can skip Step1 and Step2 and go straight to circling colonies, or use the Gui in any order you want.
@@ -51,5 +57,4 @@ To use the Lasso you will need these hot keys:
 4. The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
 5. The number of estimated colonies controls the gradient of colors that will be used.
 
-![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
 
