@@ -43,5 +43,5 @@ python path/to/ColonySelector_Gui.py
 
 You should now see the Gui! For information on how to use the Gui go to [How to use?](https://github.com/SydShafferLab/ColonySelector/wiki/Page_1).
 
-![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui2.png)
+![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui_2.png)
 
