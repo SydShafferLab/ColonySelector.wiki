@@ -35,8 +35,7 @@ Images can be converted from .tif to .jpg to reduce the size and improve speed. 
 
 The data needs to be saved as a two column (x,y) dataframe with .pkl format. Some clear examples can be found in the pandas API reference [here](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_pickle.html). Use the test_data to get the Gui running and as a template. Open the Gui.py and go to the "User defined Paths:" and change the paths to the test_data. If you are on a Windows use "C:/path/to/test_data" format, this will avoid errors. 
 
-![spin_im_AdobeExpress](https://user-images.githubusercontent.com/72091062/187485551-176dc2fe-404e-46d7-b517-20ef85763b25.gif)
-
+![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
 
 
 To run the Gui:
