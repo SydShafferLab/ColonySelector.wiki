@@ -45,8 +45,3 @@ You should now see the Gui! For information on how to use the Gui go to [How to 
 
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui.png)
 
-
-
-![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
-
-
