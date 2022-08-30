@@ -51,3 +51,5 @@ To use the Lasso you will need these hot keys:
 4. The data can be returned to the original size my clicking on the "A" that shows up on the bottom left when hovering over the plotting window. 
 5. The number of estimated colonies controls the gradient of colors that will be used.
 
+![Spinme](https://user-images.githubusercontent.com/72091062/187486919-d96fc3b8-2100-425a-8a63-7563e5748cc3.gif)
+
