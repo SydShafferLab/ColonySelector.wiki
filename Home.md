@@ -28,11 +28,7 @@ python --version
 ```
 
 ## Optional
-Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run [convert_jpg.py](https://github.com/SydShafferLab/ColonySelector/blob/master/convert_jpg.py) by changing the path Viewing the image 
-
-```bash
-conda env create -f path/to/environment.yml 
-```
+Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run [convert_jpg.py](https://github.com/SydShafferLab/ColonySelector/blob/master/convert_jpg.py) by changing the path to path/to/tif/folder/*.tif. Viewing the image while selecting colonies is preferred but optional, as is explained in "How to Run?".
 
 
 ## How to Run?
@@ -41,7 +37,9 @@ The data needs to be saved as a two column (x,y) dataframe with .pkl format. Som
 
 To run the Gui:
 
-            python path/to/ColonySelector_Gui.py
+```bash
+python path/to/ColonySelector_Gui.py
+```
 
 You should now see the Gui! For information on how to use the Gui go to [How to use?](https://github.com/SydShafferLab/ColonySelector/wiki/Page_1).
 
