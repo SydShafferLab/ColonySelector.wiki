@@ -44,7 +44,10 @@ python path/to/ColonySelector_Gui.py
 You should now see the Gui! For information on how to use the Gui go to [How to use?](https://github.com/SydShafferLab/ColonySelector/wiki/Page_1).
 
 Here is a quick example of how the colony selection looks:
+
+
 ![Gui_extra_screen_AdobeExpress](https://user-images.githubusercontent.com/72091062/187491259-0631087c-9124-4437-bd46-7aa514fb1842.gif)
+
 
 and an example of how the Gui looks when you load in an image:
 ![alt text](https://github.com/SydShafferLab/ColonySelector/blob/master/Extra/images/Gui_2.png)
