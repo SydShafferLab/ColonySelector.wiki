@@ -28,7 +28,7 @@ python --version
 ```
 
 ## Optional
-Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run _____ by changing the path Viewing the image 
+Images can be converted from .tif to .jpg to reduce the size and improve speed. To do this run [convert_jpg.py](https://github.com/SydShafferLab/ColonySelector/blob/master/convert_jpg.py) by changing the path Viewing the image 
 
 ```bash
 conda env create -f path/to/environment.yml 
